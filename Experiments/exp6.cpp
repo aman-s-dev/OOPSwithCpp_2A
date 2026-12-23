@@ -1,10 +1,6 @@
 #include<iostream>
 using namespace std;
 
-class B {
-    public:
-};
-
 class A {
     public:
     int x;
@@ -24,7 +20,6 @@ class A {
 };
 
 int main(){
-    B b1;
     A a2(100);
     A a3(a2);
     cout<<"\n";
